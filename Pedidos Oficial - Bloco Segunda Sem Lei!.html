@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos Oficial - Bloco Segunda Sem Lei! (5 Anos)</title>
+    <style>
+        :root {
+            --bg-dark: #09060f;
+            --card-bg: #14101f;
+            --card-border: rgba(255, 255, 255, 0.12);
+            --neon-pink: #ff007f;
+            --neon-lime: #a6ff00;
+            --neon-gold: #ffd700;
+            --whatsapp: #25D366;
+            --text-main: #ffffff;
+            --text-muted: #b8b3c7;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-dark);
+            background-image: 
+                radial-gradient(circle at 15% 10%, rgba(166, 255, 0, 0.14) 0%, transparent 40%),
+                radial-gradient(circle at 85% 12%, rgba(255, 0, 127, 0.18) 0%, transparent 42%),
+                radial-gradient(circle at 50% 55%, rgba(255, 215, 0, 0.06) 0%, transparent 50%);
+            color: var(--text-main);
+            min-height: 100vh;
+            line-height: 1.5;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        /* HEADER / LOGO OFICIAL */
+        header {
+            padding: 24px 0 28px;
+            text-align: center;
+            border-bottom: 2px solid rgba(255, 0, 127, 0.35);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-wrapper {
+            max-width: 560px;
+            margin: 0 auto 16px;
+            padding: 0 4px;
+            user-select: none;
+        }
+
+        .logo-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.9));
+        }
+
+        /* KIT & PREÇOS */
+        .kit-banner {
+            background: rgba(20, 16, 31, 0.92);
+            border: 2px solid rgba(255, 255, 255, 0.15);
+            border-radius: 22px;
+            padding: 16px;
+            max-width: 580px;
+            margin: 0 auto;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .kit-title {
+            font-size: 1.15rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #fff;
+            margin-bottom: 12px;
+        }
+
+        .kit-title span.plus-pink { color: var(--neon-pink); }
+        .kit-title span.plus-lime { color: var(--neon-lime); }
+
+        .price-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 14px;
+        }
+
+        .badge {
+            padding: 8px 16px;
+            border-radius: 14px;
+            font-weight: 900;
+            font-size: 1.05rem;
+            letter-spacing: 0.3px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .badge-adult {
+            background: var(--neon-pink);
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(255, 0, 127, 0.4);
+            border: 2px solid #000;
+        }
+
+        .badge-child {
+            background: var(--neon-lime);
+            color: #09060f;
+            box-shadow: 0 4px 15px rgba(166, 255, 0, 0.35);
+            border: 2px solid #000;
+        }
+
+        .btn-guide {
+            background: rgba(255, 215, 0, 0.14);
+            color: var(--neon-gold);
+            border: 1.5px solid rgba(255, 215, 0, 0.5);
+            padding: 9px 18px;
+            border-radius: 12px;
+            font-weight: 800;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: transform 0.15s ease, background 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn-guide:hover, .btn-guide:active {
+            background: rgba(255, 215, 0, 0.25);
+            transform: scale(0.98);
+        }
+
+        /* SEÇÕES DO FORMULÁRIO */
+        main {
+            padding: 24px 0 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1.5px solid var(--card-border);
+            border-radius: 22px;
+            padding: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .step-num {
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .step-pink { background: var(--neon-pink); color: #fff; }
+        .step-lime { background: var(--neon-lime); color: #09060f; }
+        .step-gold { background: var(--neon-gold); color: #09060f; }
+
+        .section-title {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #fff;
+        }
+
+        /* CAMPOS DE INPUT */
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+        }
+
+        @media (min-width: 600px) {
+            .form-grid-2 {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        label {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--text-muted);
+        }
+
+        label span.req {
+            color: var(--neon-pink);
+        }
+
+        input, select {
+            width: 100%;
+            background: #0c0914;
+            border: 1.5px solid rgba(255, 255, 255, 0.16);
+            border-radius: 12px;
+            padding: 13px 14px;
+            color: #fff;
+            font-size: 1rem;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        input:focus, select:focus {
+            border-color: var(--neon-pink);
+            box-shadow: 0 0 0 3px rgba(255, 0, 127, 0.2);
+        }
+
+        input::placeholder {
+            color: #635c75;
+        }
+
+        /* SELETOR DE CATEGORIA (TOGGLE CARDS) */
+        .category-toggle {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .cat-btn {
+            background: #0c0914;
+            border: 2px solid rgba(255, 255, 255, 0.14);
+            border-radius: 14px;
+            padding: 12px 10px;
+            color: #fff;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3px;
+        }
+
+        .cat-btn strong {
+            font-size: 1rem;
+            font-weight: 900;
+        }
+
+        .cat-btn span {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--text-muted);
+        }
+
+        .cat-btn.active-adult {
+            background: rgba(255, 0, 127, 0.16);
+            border-color: var(--neon-pink);
+            box-shadow: 0 0 18px rgba(255, 0, 127, 0.25);
+        }
+        .cat-btn.active-adult span { color: var(--neon-pink); }
+
+        .cat-btn.active-child {
+            background: rgba(166, 255, 0, 0.14);
+            border-color: var(--neon-lime);
+            box-shadow: 0 0 18px rgba(166, 255, 0, 0.22);
+        }
+        .cat-btn.active-child span { color: var(--neon-lime); }
+
+        /* CONTROLE DE QUANTIDADE E BOTÃO ADICIONAR */
+        .selector-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+            align-items: end;
+        }
+
+        @media (min-width: 600px) {
+            .selector-row {
+                grid-template-columns: 2fr 1.2fr;
+            }
+        }
+
+        .qty-box {
+            display: flex;
+            align-items: center;
+            background: #0c0914;
+            border: 1.5px solid rgba(255, 255, 255, 0.16);
+            border-radius: 12px;
+            overflow: hidden;
+            height: 49px;
+        }
+
+        .qty-btn {
+            width: 48px;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: none;
+            color: #fff;
+            font-size: 1.35rem;
+            font-weight: 900;
+            cursor: pointer;
+            transition: background 0.15s;
+        }
+
+        .qty-btn:hover { background: rgba(255, 255, 255, 0.12); }
+        .qty-btn:active { background: var(--neon-pink); }
+
+        .qty-val {
+            flex: 1;
+            text-align: center;
+            font-size: 1.15rem;
+            font-weight: 900;
+            color: #fff;
+        }
+
+        .btn-add {
+            width: 100%;
+            margin-top: 16px;
+            padding: 14px 20px;
+            border-radius: 14px;
+            border: 2px solid #000;
+            background: linear-gradient(135deg, var(--neon-lime), #84cc16);
+            color: #09060f;
+            font-size: 1.05rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            cursor: pointer;
+            box-shadow: 0 6px 20px rgba(166, 255, 0, 0.3);
+            transition: transform 0.15s ease, filter 0.2s ease;
+        }
+
+        .btn-add:hover { filter: brightness(1.06); }
+        .btn-add:active { transform: scale(0.98); }
+
+        /* CARRINHO / RESUMO */
+        .empty-cart {
+            text-align: center;
+            padding: 26px 16px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1.5px dashed rgba(255, 255, 255, 0.14);
+            border-radius: 16px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .cart-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .cart-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            background: #0c0914;
+            border: 1.5px solid rgba(255, 255, 255, 0.1);
+            border-radius: 14px;
+            padding: 12px 14px;
+        }
+
+        .item-info {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .item-tag {
+            display: inline-block;
+            width: fit-content;
+            font-size: 0.72rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            padding: 2px 8px;
+            border-radius: 6px;
+        }
+
+        .tag-adult { background: var(--neon-pink); color: #fff; }
+        .tag-child { background: var(--neon-lime); color: #09060f; }
+
+        .item-title {
+            font-weight: 800;
+            font-size: 0.98rem;
+            color: #fff;
+        }
+
+        .item-sub {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .item-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .item-price {
+            font-weight: 900;
+            font-size: 1.05rem;
+            color: var(--neon-gold);
+            white-space: nowrap;
+        }
+
+        .btn-remove {
+            background: rgba(239, 68, 68, 0.15);
+            color: #f87171;
+            border: 1px solid rgba(239, 68, 68, 0.35);
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            font-weight: 900;
+            font-size: 1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.15s;
+        }
+
+        .btn-remove:hover {
+            background: rgba(239, 68, 68, 0.3);
+        }
+
+        /* TOTAIS */
+        .totals-box {
+            margin-top: 18px;
+            padding-top: 16px;
+            border-top: 2px dashed rgba(255, 255, 255, 0.14);
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .total-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.98rem;
+            color: var(--text-muted);
+        }
+
+        .total-final {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 4px;
+            padding: 14px 16px;
+            background: rgba(255, 215, 0, 0.1);
+            border: 1.5px solid rgba(255, 215, 0, 0.35);
+            border-radius: 14px;
+        }
+
+        .total-final span:first-child {
+            font-weight: 900;
+            font-size: 1.05rem;
+            text-transform: uppercase;
+            color: #fff;
+        }
+
+        .total-final span:last-child {
+            font-weight: 900;
+            font-size: 1.45rem;
+            color: var(--neon-gold);
+        }
+
+        /* ALERTA VISUAL NA TELA */
+        .alert-box {
+            display: none;
+            margin-top: 14px;
+            padding: 13px 16px;
+            border-radius: 12px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            background: rgba(239, 68, 68, 0.18);
+            border: 1.5px solid #ef4444;
+            color: #fecaca;
+        }
+
+        .alert-box.success {
+            background: rgba(37, 211, 102, 0.16);
+            border-color: var(--whatsapp);
+            color: #bbf7d0;
+        }
+
+        /* BOTÃO WHATSAPP */
+        .btn-whatsapp {
+            width: 100%;
+            margin-top: 16px;
+            padding: 16px 20px;
+            border-radius: 16px;
+            border: 2px solid #000;
+            background: var(--whatsapp);
+            color: #052e16;
+            font-size: 1.12rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.35);
+            transition: transform 0.15s ease, filter 0.2s ease;
+        }
+
+        .btn-whatsapp:hover { filter: brightness(1.05); }
+        .btn-whatsapp:active { transform: scale(0.98); }
+
+        .btn-copy {
+            width: 100%;
+            margin-top: 10px;
+            padding: 11px 16px;
+            border-radius: 12px;
+            border: 1.5px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.06);
+            color: #fff;
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-copy:hover { background: rgba(255, 255, 255, 0.12); }
+
+        .whatsapp-note {
+            text-align: center;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin-top: 10px;
+        }
+
+        /* MODAL TABELA DE TAMANHOS */
+        .modal-backdrop {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            z-index: 999;
+            padding: 16px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-backdrop.open {
+            display: flex;
+        }
+
+        .modal-card {
+            background: #161124;
+            border: 2px solid var(--neon-pink);
+            border-radius: 22px;
+            width: 100%;
+            max-width: 480px;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 20px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+
+        .modal-header h3 {
+            font-size: 1.2rem;
+            font-weight: 900;
+            color: var(--neon-gold);
+        }
+
+        .modal-close {
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            color: #fff;
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            font-weight: 900;
+            font-size: 1.1rem;
+            cursor: pointer;
+        }
+
+        .size-group-title {
+            padding: 8px 12px;
+            border-radius: 10px;
+            font-weight: 900;
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        .size-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 18px;
+        }
+
+        .size-table td {
+            padding: 9px 12px;
+            border: 1.5px solid rgba(255, 255, 255, 0.12);
+            font-size: 0.95rem;
+        }
+
+        .size-table td:first-child {
+            font-weight: 900;
+            width: 38%;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        /* RODAPÉ */
+        footer {
+            text-align: center;
+            padding: 22px 16px 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            color: #7c758f;
+            font-size: 0.82rem;
+        }
+
+        footer strong {
+            color: #a8a0bd;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CABEÇALHO COM LOGO OFICIAL IDÊNTICA AO ABADÁ (SEM MASCOTES) -->
+    <header>
+        <div class="container">
+            <div class="logo-wrapper">
+                <svg class="logo-svg" viewBox="0 0 760 365" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Oficial Bloco Segunda Sem Lei! 5 Anos de Muita História">
+                    <g transform="rotate(-5 380 185)">
+                        <!-- Coroa Dourada no topo esquerdo -->
+                        <g transform="translate(150, 14) rotate(-14)">
+                            <path d="M8 58 L2 14 L27 35 L46 6 L65 35 L90 14 L84 58 Z" fill="#ffd700" stroke="#000000" stroke-width="6" stroke-linejoin="round"/>
+                            <rect x="8" y="64" width="76" height="11" rx="4" fill="#ffd700" stroke="#000000" stroke-width="5"/>
+                        </g>
+
+                        <!-- Palavra "Bloco" em branco com contorno preto -->
+                        <text x="260" y="78" font-family="Impact, 'Arial Black', sans-serif" font-style="italic" font-size="66" font-weight="900" fill="#ffffff" stroke="#000000" stroke-width="11" paint-order="stroke" letter-spacing="1">
+                            Bloco
+                        </text>
+
+                        <!-- Palavra "SEGUNDA" em verde limão vibrante -->
+                        <text x="380" y="168" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-style="italic" font-size="112" font-weight="900" fill="#a6ff00" stroke="#000000" stroke-width="15" paint-order="stroke" letter-spacing="1">
+                            SEGUNDA
+                        </text>
+
+                        <!-- Palavra "SEM LEI!" em rosa neon -->
+                        <text x="392" y="256" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-style="italic" font-size="108" font-weight="900" fill="#ff007f" stroke="#000000" stroke-width="15" paint-order="stroke" letter-spacing="1">
+                            SEM LEI!
+                        </text>
+
+                        <!-- Pincelada curva amarela abaixo de SEM LEI! -->
+                        <path d="M148 286 Q390 256 645 278 Q656 281 642 287 Q390 272 152 296 Q138 294 148 286 Z" fill="#ffd700" stroke="#000000" stroke-width="5" stroke-linejoin="round"/>
+
+                        <!-- Faixa curva escura com contorno verde limão e texto 5 ANOS DE MUITA HISTÓRIA -->
+                        <g transform="translate(0, 8)">
+                            <path d="M164 300 Q390 274 622 296 L615 338 Q390 316 171 342 Z" fill="#09060f" stroke="#a6ff00" stroke-width="3.5" stroke-linejoin="round"/>
+                            <path id="curvePath" d="M172 328 Q390 303 614 325" fill="none"/>
+                            <text font-family="'Arial Black', Impact, sans-serif" font-size="23" font-weight="900" fill="#ffffff" letter-spacing="1.4">
+                                <textPath href="#curvePath" startOffset="50%" text-anchor="middle">
+                                    5 ANOS DE MUITA HISTÓRIA
+                                </textPath>
+                            </text>
+                        </g>
+                    </g>
+                </svg>
+            </div>
+
+            <!-- DESTAQUE DO KIT E PREÇOS -->
+            <div class="kit-banner">
+                <div class="kit-title">
+                    Copo <span class="plus-pink">+</span> Abadá <span class="plus-lime">+</span> Caipirinha
+                </div>
+                <div class="price-badges">
+                    <div class="badge badge-adult">Adulto: R$ 55,00</div>
+                    <div class="badge badge-child">Criança: R$ 50,00</div>
+                </div>
+                <button type="button" class="btn-guide" onclick="toggleModal(true)">
+                    📏 Ver Tabela de Tamanhos Oficial
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+
+        <!-- PASSO 1: DADOS DO COMPRADOR -->
+        <section class="card">
+            <div class="section-header">
+                <div class="step-num step-pink">1</div>
+                <h2 class="section-title">Seus Dados para Reserva</h2>
+            </div>
+
+            <div class="form-grid">
+                <div class="field">
+                    <label for="buyerName">Nome Completo <span class="req">*</span></label>
+                    <input type="text" id="buyerName" placeholder="Digite seu nome completo" autocomplete="name">
+                </div>
+
+                <div class="form-grid form-grid-2">
+                    <div class="field">
+                        <label for="buyerPhone">Telefone / WhatsApp <span class="req">*</span></label>
+                        <input type="tel" id="buyerPhone" placeholder="(31) 99999-9999" maxlength="15" inputmode="numeric">
+                    </div>
+
+                    <div class="field">
+                        <label for="buyerCpf">CPF <span class="req">*</span></label>
+                        <input type="text" id="buyerCpf" placeholder="000.000.000-00" maxlength="14" inputmode="numeric">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PASSO 2: ESCOLHER ABADÁS -->
+        <section class="card">
+            <div class="section-header">
+                <div class="step-num step-lime">2</div>
+                <h2 class="section-title">Escolha os Tamanhos e Quantidades</h2>
+            </div>
+
+            <label style="display:block; margin-bottom:8px;">Categoria do Abadá:</label>
+            <div class="category-toggle">
+                <button type="button" id="btnCatAdult" class="cat-btn active-adult" onclick="selectCategory('adult')">
+                    <strong>ADULTO</strong>
+                    <span>R$ 55,00 cada</span>
+                </button>
+                <button type="button" id="btnCatChild" class="cat-btn" onclick="selectCategory('child')">
+                    <strong>CRIANÇA</strong>
+                    <span>R$ 50,00 cada</span>
+                </button>
+            </div>
+
+            <div class="selector-row">
+                <div class="field">
+                    <label for="sizeSelect">Tamanho:</label>
+                    <select id="sizeSelect"></select>
+                </div>
+
+                <div class="field">
+                    <label>Quantidade:</label>
+                    <div class="qty-box">
+                        <button type="button" class="qty-btn" onclick="changeQty(-1)" aria-label="Diminuir quantidade">−</button>
+                        <div class="qty-val" id="qtyDisplay">1</div>
+                        <button type="button" class="qty-btn" onclick="changeQty(1)" aria-label="Aumentar quantidade">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <button type="button" class="btn-add" onclick="addItemToCart()">
+                + Adicionar ao Pedido
+            </button>
+        </section>
+
+        <!-- PASSO 3: RESUMO DO PEDIDO E ENVIO -->
+        <section class="card">
+            <div class="section-header">
+                <div class="step-num step-gold">3</div>
+                <h2 class="section-title">Resumo do Seu Pedido</h2>
+            </div>
+
+            <div id="cartContainer">
+                <div class="empty-cart">
+                    Nenhum abadá adicionado ainda.<br>
+                    Escolha acima o tamanho e clique em <strong>"+ Adicionar ao Pedido"</strong>.
+                </div>
+            </div>
+
+            <div class="totals-box">
+                <div class="total-row">
+                    <span>Total de Abadás:</span>
+                    <strong id="totalItemsCount" style="color:#fff;">0 unidades</strong>
+                </div>
+                <div class="total-final">
+                    <span>Valor Total:</span>
+                    <span id="totalPriceDisplay">R$ 0,00</span>
+                </div>
+            </div>
+
+            <div id="alertBox" class="alert-box"></div>
+
+            <button type="button" class="btn-whatsapp" onclick="sendOrderWhatsApp()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                </svg>
+                Enviar Pedido no WhatsApp
+            </button>
+
+            <button type="button" class="btn-copy" onclick="copyOrderText()">
+                📋 Copiar Resumo do Pedido
+            </button>
+
+            <p class="whatsapp-note">
+                O pedido será encaminhado diretamente para <strong>Junior Salomé (+55 31 9477-0045)</strong>.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        Bloco Segunda Sem Lei! — 5 Anos de Muita História<br>
+        Criação <strong>ERICSSON PRODUÇÕES</strong>
+    </footer>
+
+    <!-- MODAL TABELA DE TAMANHOS OFICIAL -->
+    <div id="sizeModal" class="modal-backdrop" onclick="if(event.target === this) toggleModal(false)">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3>Tabela de Tamanhos Oficial</h3>
+                <button type="button" class="modal-close" onclick="toggleModal(false)">✕</button>
+            </div>
+
+            <div class="size-group-title" style="background: var(--neon-pink); color: #fff;">
+                Tamanhos Adulto — R$ 55,00
+            </div>
+            <table class="size-table">
+                <tr><td>P</td><td>Pequeno</td></tr>
+                <tr><td>M</td><td>Médio</td></tr>
+                <tr><td>G</td><td>Grande</td></tr>
+                <tr><td>GG</td><td>Extra Grande</td></tr>
+                <tr><td>XG</td><td>Extra Grande Plus</td></tr>
+            </table>
+
+            <div class="size-group-title" style="background: var(--neon-lime); color: #09060f;">
+                Tamanhos Criança — R$ 50,00
+            </div>
+            <table class="size-table" style="margin-bottom: 6px;">
+                <tr><td>0 a 1 ano</td><td>Baby</td></tr>
+                <tr><td>2 a 4 anos</td><td>Infantil</td></tr>
+                <tr><td>5 a 7 anos</td><td>Infantil</td></tr>
+                <tr><td>8 a 10 anos</td><td>Infantil</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        // Dados oficiais de preços e tamanhos
+        const PRICING = {
+            adult: {
+                label: 'Adulto',
+                price: 55.00,
+                sizes: [
+                    { value: 'P - Pequeno', text: 'P - Pequeno' },
+                    { value: 'M - Médio', text: 'M - Médio' },
+                    { value: 'G - Grande', text: 'G - Grande' },
+                    { value: 'GG - Extra Grande', text: 'GG - Extra Grande' },
+                    { value: 'XG - Extra Grande Plus', text: 'XG - Extra Grande Plus' }
+                ]
+            },
+            child: {
+                label: 'Criança',
+                price: 50.00,
+                sizes: [
+                    { value: '0 a 1 ano - Baby', text: '0 a 1 ano - Baby' },
+                    { value: '2 a 4 anos - Infantil', text: '2 a 4 anos - Infantil' },
+                    { value: '5 a 7 anos - Infantil', text: '5 a 7 anos - Infantil' },
+                    { value: '8 a 10 anos - Infantil', text: '8 a 10 anos - Infantil' }
+                ]
+            }
+        };
+
+        let currentCategory = 'adult';
+        let currentQty = 1;
+        let cart = [];
+
+        // Formata valores em Real Brasileiro
+        function formatBRL(val) {
+            return val.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+        }
+
+        // Alterna entre Adulto e Criança e atualiza o select de tamanhos
+        function selectCategory(cat) {
+            currentCategory = cat;
+            const btnAdult = document.getElementById('btnCatAdult');
+            const btnChild = document.getElementById('btnCatChild');
+
+            btnAdult.className = cat === 'adult' ? 'cat-btn active-adult' : 'cat-btn';
+            btnChild.className = cat === 'child' ? 'cat-btn active-child' : 'cat-btn';
+
+            const select = document.getElementById('sizeSelect');
+            select.innerHTML = '';
+            PRICING[cat].sizes.forEach(s => {
+                const opt = document.createElement('option');
+                opt.value = s.value;
+                opt.textContent = s.text;
+                select.appendChild(opt);
+            });
+        }
+
+        // Controla o contador de quantidade
+        function changeQty(delta) {
+            currentQty = Math.max(1, currentQty + delta);
+            document.getElementById('qtyDisplay').textContent = currentQty;
+        }
+
+        // Adiciona item ao carrinho (agrupa se já existir mesma categoria e tamanho)
+        function addItemToCart() {
+            const sizeVal = document.getElementById('sizeSelect').value;
+            const catData = PRICING[currentCategory];
+
+            const existingIndex = cart.findIndex(
+                item => item.category === currentCategory && item.size === sizeVal
+            );
+
+            if (existingIndex > -1) {
+                cart[existingIndex].qty += currentQty;
+            } else {
+                cart.push({
+                    category: currentCategory,
+                    categoryLabel: catData.label,
+                    size: sizeVal,
+                    unitPrice: catData.price,
+                    qty: currentQty
+                });
+            }
+
+            // Reseta quantidade para 1 após adicionar
+            currentQty = 1;
+            document.getElementById('qtyDisplay').textContent = '1';
+            hideAlert();
+            renderCart();
+        }
+
+        // Remove item do carrinho
+        function removeItem(index) {
+            cart.splice(index, 1);
+            renderCart();
+        }
+
+        // Renderiza a lista do carrinho e atualiza os totais
+        function renderCart() {
+            const container = document.getElementById('cartContainer');
+            const totalItemsEl = document.getElementById('totalItemsCount');
+            const totalPriceEl = document.getElementById('totalPriceDisplay');
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-cart">
+                        Nenhum abadá adicionado ainda.<br>
+                        Escolha acima o tamanho e clique em <strong>"+ Adicionar ao Pedido"</strong>.
+                    </div>
+                `;
+                totalItemsEl.textContent = '0 unidades';
+                totalPriceEl.textContent = 'R$ 0,00';
+                return;
+            }
+
+            let html = '<div class="cart-list">';
+            let totalUnits = 0;
+            let totalAmount = 0;
+
+            cart.forEach((item, idx) => {
+                const subtotal = item.unitPrice * item.qty;
+                totalUnits += item.qty;
+                totalAmount += subtotal;
+
+                const tagClass = item.category === 'adult' ? 'tag-adult' : 'tag-child';
+
+                html += `
+                    <div class="cart-item">
+                        <div class="item-info">
+                            <span class="item-tag ${tagClass}">${item.categoryLabel}</span>
+                            <div class="item-title">${item.qty}x — ${item.size}</div>
+                            <div class="item-sub">${formatBRL(item.unitPrice)} cada</div>
+                        </div>
+                        <div class="item-actions">
+                            <div class="item-price">${formatBRL(subtotal)}</div>
+                            <button type="button" class="btn-remove" onclick="removeItem(${idx})" title="Remover item">✕</button>
+                        </div>
+                    </div>
+                `;
+            });
+
+            html += '</div>';
+            container.innerHTML = html;
+
+            totalItemsEl.textContent = `${totalUnits} ${totalUnits === 1 ? 'unidade' : 'unidades'}`;
+            totalPriceEl.textContent = formatBRL(totalAmount);
+        }
+
+        // Máscara de Telefone (00) 00000-0000
+        document.getElementById('buyerPhone').addEventListener('input', function(e) {
+            let v = e.target.value.replace(/\D/g, '').slice(0, 11);
+            if (v.length > 6) {
+                v = `(${v.slice(0,2)}) ${v.slice(2,7)}-${v.slice(7)}`;
+            } else if (v.length > 2) {
+                v = `(${v.slice(0,2)}) ${v.slice(2)}`;
+            } else if (v.length > 0) {
+                v = `(${v}`;
+            }
+            e.target.value = v;
+        });
+
+        // Máscara de CPF 000.000.000-00
+        document.getElementById('buyerCpf').addEventListener('input', function(e) {
+            let v = e.target.value.replace(/\D/g, '').slice(0, 11);
+            if (v.length > 9) {
+                v = `${v.slice(0,3)}.${v.slice(3,6)}.${v.slice(6,9)}-${v.slice(9)}`;
+            } else if (v.length > 6) {
+                v = `${v.slice(0,3)}.${v.slice(3,6)}.${v.slice(6)}`;
+            } else if (v.length > 3) {
+                v = `${v.slice(0,3)}.${v.slice(3)}`;
+            }
+            e.target.value = v;
+        });
+
+        // Validação básica de CPF (11 dígitos e não repetidos)
+        function isValidCPF(cpfStr) {
+            const digits = cpfStr.replace(/\D/g, '');
+            if (digits.length !== 11 || /^(\d)\1{10}$/.test(digits)) return false;
+            return true;
+        }
+
+        function showAlert(msg, isSuccess = false) {
+            const box = document.getElementById('alertBox');
+            box.textContent = msg;
+            box.className = isSuccess ? 'alert-box success' : 'alert-box';
+            box.style.display = 'block';
+        }
+
+        function hideAlert() {
+            document.getElementById('alertBox').style.display = 'none';
+        }
+
+        // Valida dados e gera o texto formatado do pedido
+        function buildOrderMessage() {
+            const name = document.getElementById('buyerName').value.trim();
+            const phone = document.getElementById('buyerPhone').value.trim();
+            const cpf = document.getElementById('buyerCpf').value.trim();
+
+            if (name.length < 3) {
+                showAlert('Por favor, informe seu Nome Completo.');
+                document.getElementById('buyerName').focus();
+                return null;
+            }
+            if (phone.replace(/\D/g, '').length < 10) {
+                showAlert('Por favor, informe um Telefone / WhatsApp válido com DDD.');
+                document.getElementById('buyerPhone').focus();
+                return null;
+            }
+            if (!isValidCPF(cpf)) {
+                showAlert('Por favor, informe um CPF válido com 11 números.');
+                document.getElementById('buyerCpf').focus();
+                return null;
+            }
+            if (cart.length === 0) {
+                showAlert('Adicione pelo menos 1 abadá ao seu pedido antes de enviar.');
+                return null;
+            }
+
+            hideAlert();
+
+            let totalUnits = 0;
+            let totalValue = 0;
+            let itemsLines = '';
+
+            cart.forEach(item => {
+                const sub = item.unitPrice * item.qty;
+                totalUnits += item.qty;
+                totalValue += sub;
+                itemsLines += `• *${item.qty}x ${item.categoryLabel}* (${item.size}) — ${formatBRL(sub)}\n`;
+            });
+
+            const text = 
+`👑 *PEDIDO OFICIAL - BLOCO SEGUNDA SEM LEI!* 👑
+_5 Anos de Muita História_
+_(Kit: Copo + Abadá + Caipirinha)_
+
+👤 *Dados do Comprador:*
+• *Nome:* ${name}
+• *Telefone:* ${phone}
+• *CPF:* ${cpf}
+
+👕 *Itens do Pedido:*
+${itemsLines}
+📦 *Total de Abadás:* ${totalUnits} ${totalUnits === 1 ? 'unidade' : 'unidades'}
+💰 *VALOR TOTAL A PAGAR:* *${formatBRL(totalValue)}*`;
+
+            return text;
+        }
+
+        // Abre o WhatsApp do Junior Salomé (+55 31 99477-0045)
+        function sendOrderWhatsApp() {
+            const msg = buildOrderMessage();
+            if (!msg) return;
+
+            const whatsappNumber = '5531994770045';
+            const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+            showAlert('Redirecionando para o WhatsApp do Junior Salomé...', true);
+        }
+
+        // Copia o texto do pedido para a área de transferência
+        function copyOrderText() {
+            const msg = buildOrderMessage();
+            if (!msg) return;
+
+            const textarea = document.createElement('textarea');
+            textarea.value = msg;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showAlert('Resumo do pedido copiado! Cole no WhatsApp (31) 99477-0045.', true);
+            } catch (err) {
+                showAlert('Não foi possível copiar automaticamente. Use o botão verde do WhatsApp.');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // Abre/Fecha Modal da Tabela de Tamanhos
+        function toggleModal(open) {
+            const modal = document.getElementById('sizeModal');
+            modal.classList.toggle('open', open);
+        }
+
+        // Inicializa o seletor na carga da página
+        selectCategory('adult');
+    </script>
+</body>
+</html>
