@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -46,7 +47,7 @@
 
         /* HEADER / LOGO OFICIAL */
         header {
-            padding: 24px 0 28px;
+            padding: 20px 0 28px;
             text-align: center;
             border-bottom: 2px solid rgba(255, 0, 127, 0.35);
             position: relative;
@@ -54,8 +55,8 @@
         }
 
         .logo-wrapper {
-            max-width: 560px;
-            margin: 0 auto 16px;
+            max-width: 600px;
+            margin: 0 auto 14px;
             padding: 0 4px;
             user-select: none;
         }
@@ -199,7 +200,7 @@
 
         @media (min-width: 600px) {
             .form-grid-2 {
-                grid-template-columns: 1fr 1fr;
+                grid-template-columns: 1.4fr 1fr;
             }
         }
 
@@ -659,36 +660,68 @@
     <header>
         <div class="container">
             <div class="logo-wrapper">
-                <svg class="logo-svg" viewBox="0 0 760 365" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Oficial Bloco Segunda Sem Lei! 5 Anos de Muita História">
-                    <g transform="rotate(-5 380 185)">
+                <svg class="logo-svg" viewBox="0 0 780 395" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Oficial Bloco Segunda Sem Lei! 5 Anos de Muita História">
+                    <!-- Elementos festivos de fundo: confetes, serpentinas, brilhos e máscara -->
+                    <g opacity="0.9">
+                        <!-- Estrelas / Brilhos -->
+                        <path d="M90 65 L94 77 L106 81 L94 85 L90 97 L86 85 L74 81 L86 77 Z" fill="#ffd700"/>
+                        <path d="M685 55 L689 67 L701 71 L689 75 L685 87 L681 75 L669 71 L681 67 Z" fill="#a6ff00"/>
+                        <path d="M715 220 L718 229 L727 232 L718 235 L715 244 L712 235 L703 232 L712 229 Z" fill="#ffd700"/>
+                        <path d="M68 235 L71 244 L80 247 L71 250 L68 259 L65 250 L56 247 L65 244 Z" fill="#ff007f"/>
+
+                        <!-- Serpentinas -->
+                        <path d="M60 130 Q80 115 70 145 Q60 175 85 165" fill="none" stroke="#a6ff00" stroke-width="6" stroke-linecap="round"/>
+                        <path d="M715 120 Q695 135 710 155 Q725 175 700 185" fill="none" stroke="#ff007f" stroke-width="6" stroke-linecap="round"/>
+
+                        <!-- Confetes espalhados -->
+                        <rect x="125" y="110" width="12" height="6" rx="2" fill="#ff007f" transform="rotate(25 125 110)"/>
+                        <rect x="640" y="95" width="13" height="6" rx="2" fill="#ffd700" transform="rotate(-30 640 95)"/>
+                        <rect x="95" y="295" width="12" height="6" rx="2" fill="#a6ff00" transform="rotate(-18 95 295)"/>
+                        <rect x="665" y="290" width="12" height="6" rx="2" fill="#ff007f" transform="rotate(35 665 290)"/>
+                        <circle cx="115" cy="195" r="4.5" fill="#ffd700"/>
+                        <circle cx="672" cy="198" r="4.5" fill="#a6ff00"/>
+                        <circle cx="145" cy="345" r="4" fill="#ff007f"/>
+                        <circle cx="628" cy="348" r="4" fill="#ffd700"/>
+
+                        <!-- Máscara de Carnaval estilizada na base esquerda -->
+                        <g transform="translate(88, 326) rotate(-12)">
+                            <path d="M18 14 L24 0 L30 13 L35 2 L40 13 L46 0 L52 14 Z" fill="#ff007f" stroke="#000" stroke-width="2.5"/>
+                            <path d="M4 22 C4 12, 26 10, 35 18 C44 10, 66 12, 66 22 C66 34, 48 38, 35 28 C22 38, 4 34, 4 22 Z" fill="#ff007f" stroke="#ffd700" stroke-width="2.5"/>
+                            <ellipse cx="21" cy="22" rx="8" ry="4.5" fill="#09060f"/>
+                            <ellipse cx="49" cy="22" rx="8" ry="4.5" fill="#09060f"/>
+                        </g>
+                    </g>
+
+                    <!-- Logo Principal Centralizada -->
+                    <g transform="rotate(-5 390 190)">
                         <!-- Coroa Dourada no topo esquerdo -->
-                        <g transform="translate(150, 14) rotate(-14)">
+                        <g transform="translate(158, 16) rotate(-14)">
                             <path d="M8 58 L2 14 L27 35 L46 6 L65 35 L90 14 L84 58 Z" fill="#ffd700" stroke="#000000" stroke-width="6" stroke-linejoin="round"/>
                             <rect x="8" y="64" width="76" height="11" rx="4" fill="#ffd700" stroke="#000000" stroke-width="5"/>
                         </g>
 
                         <!-- Palavra "Bloco" em branco com contorno preto -->
-                        <text x="260" y="78" font-family="Impact, 'Arial Black', sans-serif" font-style="italic" font-size="66" font-weight="900" fill="#ffffff" stroke="#000000" stroke-width="11" paint-order="stroke" letter-spacing="1">
+                        <text x="268" y="80" font-family="Impact, 'Arial Black', sans-serif" font-style="italic" font-size="66" font-weight="900" fill="#ffffff" stroke="#000000" stroke-width="11" paint-order="stroke" letter-spacing="1">
                             Bloco
                         </text>
 
                         <!-- Palavra "SEGUNDA" em verde limão vibrante -->
-                        <text x="380" y="168" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-style="italic" font-size="112" font-weight="900" fill="#a6ff00" stroke="#000000" stroke-width="15" paint-order="stroke" letter-spacing="1">
+                        <text x="390" y="170" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-style="italic" font-size="112" font-weight="900" fill="#a6ff00" stroke="#000000" stroke-width="15" paint-order="stroke" letter-spacing="1">
                             SEGUNDA
                         </text>
 
                         <!-- Palavra "SEM LEI!" em rosa neon -->
-                        <text x="392" y="256" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-style="italic" font-size="108" font-weight="900" fill="#ff007f" stroke="#000000" stroke-width="15" paint-order="stroke" letter-spacing="1">
+                        <text x="402" y="258" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-style="italic" font-size="108" font-weight="900" fill="#ff007f" stroke="#000000" stroke-width="15" paint-order="stroke" letter-spacing="1">
                             SEM LEI!
                         </text>
 
                         <!-- Pincelada curva amarela abaixo de SEM LEI! -->
-                        <path d="M148 286 Q390 256 645 278 Q656 281 642 287 Q390 272 152 296 Q138 294 148 286 Z" fill="#ffd700" stroke="#000000" stroke-width="5" stroke-linejoin="round"/>
+                        <path d="M158 288 Q400 258 655 280 Q666 283 652 289 Q400 274 162 298 Q148 296 158 288 Z" fill="#ffd700" stroke="#000000" stroke-width="5" stroke-linejoin="round"/>
 
                         <!-- Faixa curva escura com contorno verde limão e texto 5 ANOS DE MUITA HISTÓRIA -->
                         <g transform="translate(0, 8)">
-                            <path d="M164 300 Q390 274 622 296 L615 338 Q390 316 171 342 Z" fill="#09060f" stroke="#a6ff00" stroke-width="3.5" stroke-linejoin="round"/>
-                            <path id="curvePath" d="M172 328 Q390 303 614 325" fill="none"/>
+                            <path d="M174 302 Q400 276 632 298 L625 340 Q400 318 181 344 Z" fill="#09060f" stroke="#a6ff00" stroke-width="3.5" stroke-linejoin="round"/>
+                            <path id="curvePath" d="M182 330 Q400 305 624 327" fill="none"/>
                             <text font-family="'Arial Black', Impact, sans-serif" font-size="23" font-weight="900" fill="#ffffff" letter-spacing="1.4">
                                 <textPath href="#curvePath" startOffset="50%" text-anchor="middle">
                                     5 ANOS DE MUITA HISTÓRIA
@@ -718,29 +751,22 @@
     <!-- CONTEÚDO PRINCIPAL -->
     <main class="container">
 
-        <!-- PASSO 1: DADOS DO COMPRADOR -->
+        <!-- PASSO 1: DADOS DO COMPRADOR (APENAS NOME E TELEFONE) -->
         <section class="card">
             <div class="section-header">
                 <div class="step-num step-pink">1</div>
                 <h2 class="section-title">Seus Dados para Reserva</h2>
             </div>
 
-            <div class="form-grid">
+            <div class="form-grid form-grid-2">
                 <div class="field">
                     <label for="buyerName">Nome Completo <span class="req">*</span></label>
                     <input type="text" id="buyerName" placeholder="Digite seu nome completo" autocomplete="name">
                 </div>
 
-                <div class="form-grid form-grid-2">
-                    <div class="field">
-                        <label for="buyerPhone">Telefone / WhatsApp <span class="req">*</span></label>
-                        <input type="tel" id="buyerPhone" placeholder="(31) 99999-9999" maxlength="15" inputmode="numeric">
-                    </div>
-
-                    <div class="field">
-                        <label for="buyerCpf">CPF <span class="req">*</span></label>
-                        <input type="text" id="buyerCpf" placeholder="000.000.000-00" maxlength="14" inputmode="numeric">
-                    </div>
+                <div class="field">
+                    <label for="buyerPhone">Telefone / WhatsApp <span class="req">*</span></label>
+                    <input type="tel" id="buyerPhone" placeholder="(31) 99999-9999" maxlength="15" inputmode="numeric">
                 </div>
             </div>
         </section>
@@ -832,8 +858,7 @@
 
     <!-- RODAPÉ -->
     <footer>
-        Bloco Segunda Sem Lei! — 5 Anos de Muita História<br>
-        Criação <strong>ERICSSON PRODUÇÕES</strong>
+        Bloco Segunda Sem Lei! &bull; Criação <strong>ERICSSON PRODUÇÕES</strong>
     </footer>
 
     <!-- MODAL TABELA DE TAMANHOS OFICIAL -->
@@ -1025,26 +1050,6 @@
             e.target.value = v;
         });
 
-        // Máscara de CPF 000.000.000-00
-        document.getElementById('buyerCpf').addEventListener('input', function(e) {
-            let v = e.target.value.replace(/\D/g, '').slice(0, 11);
-            if (v.length > 9) {
-                v = `${v.slice(0,3)}.${v.slice(3,6)}.${v.slice(6,9)}-${v.slice(9)}`;
-            } else if (v.length > 6) {
-                v = `${v.slice(0,3)}.${v.slice(3,6)}.${v.slice(6)}`;
-            } else if (v.length > 3) {
-                v = `${v.slice(0,3)}.${v.slice(3)}`;
-            }
-            e.target.value = v;
-        });
-
-        // Validação básica de CPF (11 dígitos e não repetidos)
-        function isValidCPF(cpfStr) {
-            const digits = cpfStr.replace(/\D/g, '');
-            if (digits.length !== 11 || /^(\d)\1{10}$/.test(digits)) return false;
-            return true;
-        }
-
         function showAlert(msg, isSuccess = false) {
             const box = document.getElementById('alertBox');
             box.textContent = msg;
@@ -1056,11 +1061,10 @@
             document.getElementById('alertBox').style.display = 'none';
         }
 
-        // Valida dados e gera o texto formatado do pedido
+        // Valida dados (Nome, Telefone e Itens) e gera o texto formatado do pedido
         function buildOrderMessage() {
             const name = document.getElementById('buyerName').value.trim();
             const phone = document.getElementById('buyerPhone').value.trim();
-            const cpf = document.getElementById('buyerCpf').value.trim();
 
             if (name.length < 3) {
                 showAlert('Por favor, informe seu Nome Completo.');
@@ -1070,11 +1074,6 @@
             if (phone.replace(/\D/g, '').length < 10) {
                 showAlert('Por favor, informe um Telefone / WhatsApp válido com DDD.');
                 document.getElementById('buyerPhone').focus();
-                return null;
-            }
-            if (!isValidCPF(cpf)) {
-                showAlert('Por favor, informe um CPF válido com 11 números.');
-                document.getElementById('buyerCpf').focus();
                 return null;
             }
             if (cart.length === 0) {
@@ -1103,7 +1102,6 @@ _(Kit: Copo + Abadá + Caipirinha)_
 👤 *Dados do Comprador:*
 • *Nome:* ${name}
 • *Telefone:* ${phone}
-• *CPF:* ${cpf}
 
 👕 *Itens do Pedido:*
 ${itemsLines}
@@ -1113,12 +1111,12 @@ ${itemsLines}
             return text;
         }
 
-        // Abre o WhatsApp do Junior Salomé (+55 31 99477-0045)
+        // Abre o WhatsApp do Junior Salomé (+55 31 9477-0045)
         function sendOrderWhatsApp() {
             const msg = buildOrderMessage();
             if (!msg) return;
 
-            const whatsappNumber = '5531994770045';
+            const whatsappNumber = '553194770045';
             const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`;
             window.open(url, '_blank', 'noopener,noreferrer');
             showAlert('Redirecionando para o WhatsApp do Junior Salomé...', true);
@@ -1137,7 +1135,7 @@ ${itemsLines}
             textarea.select();
             try {
                 document.execCommand('copy');
-                showAlert('Resumo do pedido copiado! Cole no WhatsApp (31) 99477-0045.', true);
+                showAlert('Resumo do pedido copiado! Cole no WhatsApp (31) 9477-0045.', true);
             } catch (err) {
                 showAlert('Não foi possível copiar automaticamente. Use o botão verde do WhatsApp.');
             }
@@ -1155,3 +1153,4 @@ ${itemsLines}
     </script>
 </body>
 </html>
+```
